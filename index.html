@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Firebase</title>
+
+
+  <link rel="icon" type="image/png" href="icon.png">
+
+
+  <link rel="manifest" href="manifest.json">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    
+    <img src="icon.png" alt="Ícone do app" class="app-icon">
+
+    <h1>Bem-vindo 💙</h1>
+
+    <h2>Crie sua conta</h2>
+    <form id="registro-form" class="card">
+      <input type="email" id="registro-email" placeholder="Email" required>
+      <input type="password" id="registro-senha" placeholder="Senha" required>
+      <button type="submit">Registrar</button>
+    </form>
+
+    <h2>Já tem conta?</h2>
+    <form id="login-form" class="card">
+      <input type="email" id="login-email" placeholder="Email" required>
+      <input type="password" id="login-senha" placeholder="Senha" required>
+      <button type="submit">Entrar</button>
+    </form>
+
+    <button id="logout-btn" class="logout-btn">Sair</button>
+  </div>
+
+  <!-- Scripts -->
+  <script type="module" src="firebase-config.js"></script>
+  <script type="module" src="FirebaseAuthService.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
